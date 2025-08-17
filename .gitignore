@@ -1,0 +1,16 @@
+# Server (.NET)
+**/bin/
+**/obj/
+**/.vs/
+**/appsettings.Development.json
+**/appsettings.Production.json
+
+# Client (if React/Node)
+**/node_modules/
+**/build/
+**/.env.local
+**/.env.production
+
+# General
+*.log
+.DS_Store
